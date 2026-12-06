@@ -1,0 +1,62 @@
+=== Synthetic Bayer metadata ===
+{
+  "schema_version": 1,
+  "dng_version": "1.4.0.0",
+  "verdict": "bayer-cfa",
+  "raw_directories": [
+    {
+      "directory": "IFD0/SubIFD0",
+      "kind": "bayer-cfa",
+      "width": 4000,
+      "height": 3000,
+      "bayer_pattern": "RGGB",
+      "photometric": 32803,
+      "bits_per_sample": [
+        16
+      ],
+      "samples_per_pixel": 1,
+      "compression_tag": 1,
+      "active_area": null,
+      "black_level_repeat_dim": null,
+      "black_level": [
+        64
+      ],
+      "white_level": [
+        4095
+      ]
+    }
+  ],
+  "skipped_directories": 1,
+  "limitation": "Metadata evidence only; not proof of exposure count, capture API, or absence of prior processing."
+}
+=== Synthetic LinearRaw metadata ===
+{
+  "schema_version": 1,
+  "dng_version": "1.4.0.0",
+  "verdict": "linear-raw",
+  "raw_directories": [
+    {
+      "directory": "IFD0/SubIFD0",
+      "kind": "linear-raw",
+      "width": 4000,
+      "height": 3000,
+      "bayer_pattern": null,
+      "photometric": 34892,
+      "bits_per_sample": [
+        16
+      ],
+      "samples_per_pixel": 1,
+      "compression_tag": 1,
+      "active_area": null,
+      "black_level_repeat_dim": null,
+      "black_level": [
+        64
+      ],
+      "white_level": [
+        4095
+      ]
+    }
+  ],
+  "skipped_directories": 1,
+  "limitation": "Metadata evidence only; not proof of exposure count, capture API, or absence of prior processing."
+}
